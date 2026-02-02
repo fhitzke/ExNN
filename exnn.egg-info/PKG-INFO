@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: exnn
+Version: 0.1
+Summary: The enhanced explainable neural network with sparse, orthogonal and smooth constraints
+Home-page: https://github.com/ZebinYang/exnn
+Author: Zebin Yang
+Author-email: yangzb2010@connect.hku.hk
+License: GPL
+License-File: LICENSE
+Requires-Dist: matplotlib>=2.2.2
+Requires-Dist: tensorflow>=2.0.0
+Requires-Dist: numpy>=1.15.2
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: license
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: summary

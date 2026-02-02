@@ -1,0 +1,16 @@
+LICENSE
+README.md
+setup.cfg
+setup.py
+exnn/__init__.py
+exnn/base.py
+exnn/exnn.py
+exnn/gamnet.py
+exnn/layers.py
+exnn/xnn.py
+exnn.egg-info/PKG-INFO
+exnn.egg-info/SOURCES.txt
+exnn.egg-info/dependency_links.txt
+exnn.egg-info/not-zip-safe
+exnn.egg-info/requires.txt
+exnn.egg-info/top_level.txt
